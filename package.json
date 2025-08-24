@@ -1,0 +1,20 @@
+{
+  "name": "gpt-5-sdk",
+  "version": "1.0.0",
+  "description": "The Future of Reasoning",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "ts-node src/example.ts"
+  },
+  "keywords": [
+    "gpt-5",
+    "ai",
+    "parody"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}
