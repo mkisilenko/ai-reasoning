@@ -1,7 +1,11 @@
-# GPT-5-like reasoning SDK - The Future of Open-Source Reasoning Is Here
+# GPT-5-like reasoning SDK 
+# The Future of Open-Source Reasoning Is Here
+
+The secret that the AI Labs keep from you:
 
 ```typescript
-export async function getGPT5Completion(prompt: string, isReasoning: boolean): Promise<string> {
+export async function getGPT5Completion(prompt: string, 
+isReasoning: boolean): Promise<string> {
     if (isReasoning) {
         console.log("GPT-5 is now reasoning...");
         await sleep(30);
