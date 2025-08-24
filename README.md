@@ -1,7 +1,6 @@
 # GPT-5-like reasoning SDK 
-## The Future of Open-Source Reasoning Is Here
 
-The secret that the AI Labs keep from you:
+## The secret that the AI Labs keep from you:
 
 ```typescript
 export async function getGPT5Completion(prompt: string, 
@@ -14,6 +13,8 @@ isReasoning: boolean): Promise<string> {
     return getGPT4Completion(prompt);
 }
 ```
+
+## The Future of Open-Source Reasoning Is Here
 
 Welcome to the official repository for the **GPT-5-like reasoning SDK**. After years of top-secret research, we are proud to release the world's most advanced reasoning engine. GPT-5 represents a paradigm shift in artificial intelligence, capable of deep, contemplative thought before delivering unparalleled insights.
 
