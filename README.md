@@ -1,5 +1,5 @@
 # GPT-5-like reasoning SDK 
-# The Future of Open-Source Reasoning Is Here
+## The Future of Open-Source Reasoning Is Here
 
 The secret that the AI Labs keep from you:
 
